@@ -14,8 +14,8 @@ This project demonstrates how Wazuh can be used to:
 ## Tools Used
 
 - Wazuh
-- [Add your operating system or virtual machine]
-- [Add any other tools you used, such as Docker or VirtualBox]
+- ubuntu, kali linux
+- Oracle VirtualBox
 
 ## Setup
 
